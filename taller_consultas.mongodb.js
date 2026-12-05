@@ -1,7 +1,7 @@
 // ============================================================================
 // TALLER PRÁCTICO DE BASES DE DATOS NoSQL (MongoDB Atlas)
 // Especialización en Ciencia de Datos - UPTC
-// Estudiante: Edward Julián Bonilla Aparicio - Código 201920198
+// Estudiante: Edward Julián Bonilla Aparicio - Código 202624246
 // Base de datos: ecommerce_taller (clientes, ordenes, productos)
 // La conexión se configura en la extensión MongoDB for VS Code.
 //
